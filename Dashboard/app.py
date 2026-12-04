@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 # 1. KONFIGURASI HALAMAN STREAMLIT & CSS SERAGAM
 # =========================================================
 st.set_page_config(
-    page_title="BRImo Sentiment Dashboard - RO Medan",
+    page_title="BRImo Sentiment Dashboard",
     page_icon="🏦",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -219,8 +219,6 @@ if selected_rating != 'Semua':
 st.sidebar.markdown("---")
 st.sidebar.markdown("""
     **PT Bank Rakyat Indonesia (Persero) Tbk**  
-    *Regional Office Medan*  
-    *Data Science Analytics Project*
 """)
 
 # =========================================================
